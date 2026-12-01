@@ -14,7 +14,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
 		"@tailwindcss/vite": "^4.3.5",
-		"astro": "7.4.13",
+		"astro": "7.4.14",
 		"tailwindcss": "^4.3.5",
 		"typed.js": "^3.0.0",
 		"typescript": "~7.0.2"
