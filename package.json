@@ -17,7 +17,7 @@
 		"astro": "7.4.14",
 		"tailwindcss": "^4.3.5",
 		"typed.js": "^3.0.0",
-		"typescript": "~7.0.2"
+		"typescript": "~7.1.0"
 	},
 	"dependencies": {
 		"@faststats/web": "^0.16.0",
